@@ -5,6 +5,11 @@ Falta :
 
 - MD5
 - BBCode
-- Captcha 
 - Mostrar errores de logeo
 - Revisar logout despues de Cerrar Sesion
+
+Vista Home:
+- Quitar Captcha
+- Centrar Logo .
+- Agrandar Botón Envía
+- Centrar Botón Enviar
