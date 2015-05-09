@@ -4,3 +4,6 @@ Bugs:
 Falta :
 
 - MD5
+- BBCode
+- Captcha 
+- Mostrar errores de logeo
