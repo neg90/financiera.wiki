@@ -7,3 +7,4 @@ Falta :
 - BBCode
 - Captcha 
 - Mostrar errores de logeo
+- Revisar logout despues de Cerrar Sesion
