@@ -7,9 +7,16 @@ Falta :
 - BBCode
 - Mostrar errores de logeo
 - Revisar logout despues de Cerrar Sesion
+- Informar al intentar salir del formulario que no se guardaron cambios.
+- Alta en buscadores.
 
 Vista Home:
-- Quitar Captcha
-- Centrar Logo .
-- Agrandar Botón Envía
-- Centrar Botón Enviar
+- Quitar Captcha [Solucionado]
+- Centrar Logo . [Solucionado]
+- Agrandar Botón Envía [Solucionado]
+- Centrar Botón Enviar[Solucionado]
+- Naveyra en mayusculas.
+- Falta responsive
+- Retoques vista
+
+
