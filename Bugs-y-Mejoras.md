@@ -4,7 +4,7 @@ Bugs:
 Falta :
 
 - MD5
-- BBCode
+- BBCode [Solucionado]
 - Mostrar errores de logeo
 - Revisar logout despues de Cerrar Sesion
 - Informar al intentar salir del formulario que no se guardaron cambios.
