@@ -18,5 +18,6 @@ Vista Home:
 - Naveyra en mayusculas.
 - Falta responsive
 - Retoques vista
+- Poner los puntos de Servicios sobre el margen igual que en Datos.
 
 
